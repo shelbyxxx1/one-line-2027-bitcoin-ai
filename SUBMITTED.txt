@@ -1,0 +1,4 @@
+submission: 01a25e4d-e4ee-72c2-8616-b373de71ceb5
+competition: u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0
+commit: f4563335b594c0c2ee3e5b11e3bc4476f7676291
+title: Revocable Allowances, Not Seed Phrases
